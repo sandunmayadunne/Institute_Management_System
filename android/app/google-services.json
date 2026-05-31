@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "960611550188",
+    "project_id": "institute-management-app-16131",
+    "storage_bucket": "institute-management-app-16131.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:960611550188:android:a8b8a22de9acdb3215b6c9",
+        "android_client_info": {
+          "package_name": "com.example.institute_management_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDDjgoWE2vwjeXm30F77hRQaRszWrbue_8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
